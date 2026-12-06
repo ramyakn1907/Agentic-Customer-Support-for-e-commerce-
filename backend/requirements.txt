@@ -6,7 +6,7 @@ pydantic[email]
 pyjwt
 bcrypt
 groq
-fastembed
+# fastembed  # optional: uncomment + set ENABLE_EMBEDDINGS=true if you have >1GB RAM
 numpy
 python-multipart
 mongomock-motor
