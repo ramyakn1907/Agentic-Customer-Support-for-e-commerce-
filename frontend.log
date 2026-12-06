@@ -1,0 +1,15 @@
+
+> cartly-frontend@1.0.0 dev
+> vite --host 127.0.0.1
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m520[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m8:44:21 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m8:44:21 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m8:50:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/OrderDetail.jsx[22m
+[2m8:56:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Tickets.jsx[22m
+[2m8:59:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Tickets.jsx[22m
+[2m9:14:46 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Orders.jsx[22m
+[2m9:14:46 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/OrderDetail.jsx[22m

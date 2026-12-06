@@ -1,0 +1,7 @@
+INFO:     Started server process [12992]
+INFO:     Waiting for application startup.
+WARNING rag: RAG: embeddings unavailable (DLL load failed while importing mmh3: An Application Control policy has blocked this file.). Using keyword search only.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50531 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50533 - "GET /api/products?q=shoes HTTP/1.1" 200 OK

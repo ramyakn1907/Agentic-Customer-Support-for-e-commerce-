@@ -61,10 +61,13 @@ class KnowledgeBase:
 
     # ---- embeddings (optional) ----
     def _try_embeddings(self):
+        s = get_settings()
+        if not s.enable_embeddings or not s.embedding_model.strip():
+            log.info("RAG: %d chunks, embeddings disabled (using keyword search).", len(self.chunks))
+            return
         try:
             from fastembed import TextEmbedding
 
-            s = get_settings()
             s.rag_cache_dir.mkdir(exist_ok=True)
             self.embedder = TextEmbedding(model_name=s.embedding_model, cache_dir=str(s.rag_cache_dir / "models"))
             texts = [f"{c.title} - {c.heading}\n{c.text}" for c in self.chunks]

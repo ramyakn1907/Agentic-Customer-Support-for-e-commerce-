@@ -27,6 +27,7 @@ class Settings(BaseSettings):
     support_docs_dir: Path = PROJECT_DIR / "support_docs"
     rag_cache_dir: Path = BACKEND_DIR / ".rag_cache"
     embedding_model: str = "BAAI/bge-small-en-v1.5"
+    enable_embeddings: bool = True
 
     # Show OTPs as a simulated SMS in the UI (no real SMS gateway). Turn off in production.
     dev_mode: bool = True
