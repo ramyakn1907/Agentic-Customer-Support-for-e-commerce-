@@ -2,6 +2,8 @@
 
 **An end-to-end e-commerce storefront paired with a multi-agent AI customer support assistant built on FastAPI, React, MongoDB, Groq, and hybrid RAG.**
 
+**Live Demo:** [https://cartly-agentic-chatbot.netlify.app/](https://cartly-agentic-chatbot.netlify.app/)
+
 ---
 
 ## Table of Contents
