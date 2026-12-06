@@ -32,7 +32,7 @@ class Settings(BaseSettings):
 
     # Show OTPs as a simulated SMS in the UI (no real SMS gateway). Turn off in production.
     dev_mode: bool = True
-    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
+    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,https://cartly-agentic-chatbot.netlify.app"
 
 
 @lru_cache
